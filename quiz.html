@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz | Spark Study Spot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body class="quiz-page">
+
+<header>
+    <h2>💜 Spark Study Spot</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#classes">Classes</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<main class="quiz-container">
+    <h1>Online Learning Quiz</h1>
+    <p>கற்றுக்கொள்வோம்! பயிற்சி செய்வோம்!</p>
+
+    <div id="setup">
+        <label for="studentClass">Select Class | வகுப்பு</label>
+        <select id="studentClass">
+            <option value="">Choose your class</option>
+        </select>
+
+        <label for="subject">Select Subject | பாடம்</label>
+        <select id="subject">
+            <option value="">Choose your subject</option>
+            <option value="Mathematics">Mathematics – கணிதம்</option>
+            <option value="Science">Science – அறிவியல்</option>
+            <option value="English">English</option>
+            <option value="Tamil">Tamil – தமிழ்</option>
+            <option value="Social Science">Social Science – சமூக அறிவியல்</option>
+            <option value="General Knowledge">General Knowledge – பொது அறிவு</option>
+        </select>
+
+        <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <div id="quizBox" hidden>
+        <div class="quiz-info">
+            <span id="questionNumber"></span>
+            <span>10 Questions | 10 Marks</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="questionText"></h2>
+        <div id="options"></div>
+
+        <button id="nextBtn" disabled>Next Question</button>
+    </div>
+
+    <div id="resultBox" hidden>
+        <h2>Quiz Completed! 🎉</h2>
+        <p id="resultText"></p>
+        <p id="feedbackText"></p>
+        <button id="retryBtn">Try Again</button>
+        <button id="homeBtn">Back to Home</button>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Spark Study Spot. Learn Today. Lead Tomorrow. 💜</p>
+</footer>
+
+<script src="quiz.js"></script>
+</body>
+</html>
